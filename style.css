@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: white;
+  text-align: center;
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  background: #111;
+  padding: 10px 20px;
+}
+
+.logo {
+  width: 40px;
+  margin-right: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.title {
+  background: white;
+  color: black;
+  display: inline-block;
+  padding: 5px 20px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+
+.examples {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 30px 0;
+}
+
+.box {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  background: limegreen;
+  box-shadow: 0 0 15px #333;
+}
+
+.box span {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+  color: #fff;
+}
+
+.inner {
+  position: absolute;
+  top: -30px;
+  left: 20px;
+  width: 100px;
+  height: 100px;
+  background: red;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.circle {
+  border-radius: 50px;
+}
+
+
+.info {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px 0;
+}
+
+.card {
+  background: #8B0000;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  color: white;
+  box-shadow: 0 0 15px #333;
+}
+
+.card h2 {
+  margin: 10px 0;
+}
